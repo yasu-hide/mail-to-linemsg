@@ -9,7 +9,10 @@ overrides:
   "qs": ">=6.16.2"
   "eslint>ajv": "6.14.0"
   "eslint>js-yaml": "3.14.2"
-  "cross-spawn": "7.0.6"
+  "cross-spawn": "7.1.2"
+  # ws の未パッチ版 (GHSA-37g9-w4hg-h9qr) 対応。transitive依存でDependabotが自動更新不可と判定したため手動override。
+  "ws@^7": "7.5.14"
+  "ws@^8": "8.23.0"
   "brace-expansion": "2.0.3"
   "flatted": "3.4.2"
   "filelist>minimatch": "5.1.8"

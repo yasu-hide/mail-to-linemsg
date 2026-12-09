@@ -48,7 +48,7 @@
     "iconv": "^3.0.1",
     "mqtt": "^5.17.0",
     "multer": "^2.5.0",
-    "pg-promise": "^12.8.0",
+    "pg-promise": "^12.9.0",
     "querystring": "^0.2.1",
     "secure-compare": "^3.0.1"
   },

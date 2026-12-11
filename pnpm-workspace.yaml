@@ -25,3 +25,6 @@ overrides:
   "baseline-browser-mapping": "2.11.41"
   # dependabot alert #92 (proxy-addr, GHSA-jqcg-44mw-7w3h) 対応。transitive依存のため手動override。
   "proxy-addr": "2.0.8"
+  # dependabot alert #101 (glob, GHSA: absolute ignore bypass) 対応。help-me@3 (mqtt@4 の CLI bin でのみ使用) が glob@7 を引くため、
+  # 依存ゼロの help-me@5 に override。transitive依存でDependabotが自動更新不可と判定したため手動override。
+  "help-me": "5.0.0"

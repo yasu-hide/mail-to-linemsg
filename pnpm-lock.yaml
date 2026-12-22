@@ -80,8 +80,8 @@ importers:
         specifier: ^3.0.1
         version: 3.0.1
       mqtt:
-        specifier: ^5.17.0
-        version: 5.17.0
+        specifier: ^5.18.0
+        version: 5.18.0
       multer:
         specifier: ^2.5.0
         version: 2.5.0
@@ -177,8 +177,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  '@babel/runtime@7.29.16':
-    resolution: {integrity: sha512-LKBjGopxrQE0aFucNL69OyyyF143MOWUULEOftU3oCgyD35Sy84UUpVnt/sNvTb7ZmCyALSt7om+fojlW35zYQ==}
+  '@babel/runtime@7.29.19':
+    resolution: {integrity: sha512-+JezpAGYSxs8/Yd+4fNxF/LkLzqd/YXn6RGpTsU4peX1EhXkUUYJ/A4fgEDh74BRCaznV/1jaN7ovUS+xN/Hbg==}
     engines: {node: '>=6.9.0'}
 
   '@babel/template@7.29.7':
@@ -318,6 +318,9 @@ packages:
 
   '@types/node@26.6.11':
     resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/readable-stream@4.0.25':
     resolution: {integrity: sha512-7GsxL8Wd5X3jh73/qgW7WCnbBvGSdD8U3E4Jiuus3/8I+PN20DtlkJtwFhr/sImXfDDQ2Z03i/9wNiIF3TVSsw==}
@@ -1359,8 +1362,8 @@ packages:
     engines: {node: '>=10.0.0'}
     hasBin: true
 
-  mqtt@5.17.0:
-    resolution: {integrity: sha512-ZW1PXUkJ6EwnLHy68r6r9eHpmaSB1HEE1vA+w3PgKrto2xV/iB1eNAoaTxpgopovYlAnokkvO3b9S5NgCLGb+Q==}
+  mqtt@5.18.0:
+    resolution: {integrity: sha512-Q5Xmjmc2JxsWXGZj0xJH1n/YgR5HMO0gfysrMrUQfJIQaZ4oJG3jtoa37h1jG4SbT5HZrVakOHrHTk2i2Q6ctQ==}
     engines: {node: '>=16.0.0'}
     hasBin: true
 
@@ -2085,7 +2088,7 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.7
 
-  '@babel/runtime@7.29.16': {}
+  '@babel/runtime@7.29.19': {}
 
   '@babel/template@7.29.7':
     dependencies:
@@ -2233,13 +2236,17 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
+  '@types/node@26.6.12':
+    dependencies:
+      undici-types: 8.9.0
+
   '@types/readable-stream@4.0.25':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/ws@8.18.2':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   abort-controller@3.0.0:
     dependencies:
@@ -2408,7 +2415,7 @@ snapshots:
 
   broker-factory@3.1.16:
     dependencies:
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.19
       fast-unique-numbers: 9.0.27
       tslib: 2.9.1
       worker-factory: 7.0.51
@@ -3016,7 +3023,7 @@ snapshots:
 
   fast-unique-numbers@9.0.27:
     dependencies:
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.19
       tslib: 2.9.1
 
   file-entry-cache@11.1.5:
@@ -3512,7 +3519,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  mqtt@5.17.0:
+  mqtt@5.18.0:
     dependencies:
       '@types/readable-stream': 4.0.25
       '@types/ws': 8.18.2
@@ -4236,13 +4243,13 @@ snapshots:
 
   worker-factory@7.0.51:
     dependencies:
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.19
       fast-unique-numbers: 9.0.27
       tslib: 2.9.1
 
   worker-timers-broker@8.0.19:
     dependencies:
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.19
       broker-factory: 3.1.16
       fast-unique-numbers: 9.0.27
       tslib: 2.9.1
@@ -4250,13 +4257,13 @@ snapshots:
 
   worker-timers-worker@9.0.16:
     dependencies:
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.19
       tslib: 2.9.1
       worker-factory: 7.0.51
 
   worker-timers@8.0.36:
     dependencies:
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.19
       tslib: 2.9.1
       worker-timers-broker: 8.0.19
       worker-timers-worker: 9.0.16

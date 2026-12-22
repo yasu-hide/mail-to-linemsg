@@ -46,7 +46,7 @@
     "helmet": "^9.0.0",
     "html-to-text": "^10.0.1",
     "iconv": "^3.0.1",
-    "mqtt": "^5.17.0",
+    "mqtt": "^5.18.0",
     "multer": "^2.5.0",
     "pg-promise": "^12.9.0",
     "querystring": "^0.2.1",

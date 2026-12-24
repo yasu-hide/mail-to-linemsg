@@ -5,6 +5,8 @@ allowBuilds:
   iconv: true
 
 overrides:
+  # domutils 3.2.2 は既知の脆弱性を含むため、htmlparser2 が引く旧メジャーを安全版へ手動override。
+  "domutils": "4.1.2"
   "qs": ">=6.16.2"
   "eslint>ajv": "6.14.0"
   "cross-spawn": "7.1.2"
